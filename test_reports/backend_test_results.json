@@ -1,0 +1,73 @@
+{
+  "timestamp": "2025-11-10T23:56:00.151383",
+  "total_tests": 13,
+  "passed_tests": 12,
+  "success_rate": 92.3076923076923,
+  "results": [
+    {
+      "test": "User Registration",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "User Login",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Current User",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Create Client",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get All Clients",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Client by ID",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Generate Metrics",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Client Metrics",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Latest Metrics",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get All Alerts",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Client Alerts",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Get Dashboard Stats",
+      "success": true,
+      "details": ""
+    },
+    {
+      "test": "Unauthorized Access Test",
+      "success": false,
+      "details": "Expected 401, got 403 - Not authenticated"
+    }
+  ]
+}
