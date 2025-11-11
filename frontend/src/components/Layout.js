@@ -32,10 +32,13 @@ export default function Layout({ children, onLogout }) {
               >
                 {sidebarOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
               </Button>
-              <div className="flex items-center gap-2">
-                <div className="bg-gradient-to-br from-yellow-400 to-orange-500 p-2 rounded-lg">
-                  <Sun className="h-6 w-6 text-white" data-testid="header-logo" />
-                </div>
+              <div className="flex items-center gap-3">
+                <img 
+                  src="https://customer-assets.emergentagent.com/job_panel-pulse-2/artifacts/kzy47kbd_sunterra.jpg" 
+                  alt="Sunterra Solar Energy" 
+                  className="h-10 w-auto object-contain bg-white rounded-lg p-1"
+                  data-testid="header-logo"
+                />
                 <h1 className="text-2xl font-bold text-white" data-testid="company-name">Sunterra Solar</h1>
               </div>
             </div>
