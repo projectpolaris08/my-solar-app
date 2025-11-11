@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { Button } from './ui/button';
-import { LayoutDashboard, Users, Bell, LogOut, Menu, X, Sun } from 'lucide-react';
+import { LayoutDashboard, Users, Bell, LogOut, Menu, X } from 'lucide-react';
 
 export default function Layout({ children, onLogout }) {
   const [sidebarOpen, setSidebarOpen] = useState(false);
