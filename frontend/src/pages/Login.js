@@ -42,9 +42,12 @@ export default function Login({ onLogin }) {
       <Card className="w-full max-w-md glass-card fade-in" data-testid="login-card">
         <CardHeader className="text-center space-y-2">
           <div className="flex justify-center mb-4">
-            <div className="bg-gradient-to-br from-yellow-400 to-orange-500 p-4 rounded-full">
-              <Sun className="w-12 h-12 text-white" data-testid="logo-icon" />
-            </div>
+            <img 
+              src="https://customer-assets.emergentagent.com/job_panel-pulse-2/artifacts/kzy47kbd_sunterra.jpg" 
+              alt="Sunterra Solar Energy" 
+              className="h-24 w-auto object-contain"
+              data-testid="logo-icon"
+            />
           </div>
           <CardTitle className="text-3xl font-bold gradient-text" data-testid="app-title">Sunterra Solar</CardTitle>
           <CardDescription className="text-base" data-testid="app-subtitle">
